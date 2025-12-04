@@ -1,0 +1,29 @@
+# ---- React / Node ----
+node_modules/
+build/
+dist/
+
+# ---- Python / AI / Jupyter ----
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.env/
+.env*/
+
+# ---- Data / Training Images ----
+data/
+datasets/
+images/
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.csv
+*.zip
+*.tar
+*.gz
+
+# ---- System Files ----
+.DS_Store
+Thumbs.db

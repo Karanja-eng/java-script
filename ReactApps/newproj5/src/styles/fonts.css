@@ -1,0 +1,103 @@
+
+
+/* src/styles/fonts.css */
+
+/* ------------------ */
+/*  Barricito (400)   */
+/* ------------------ */
+@font-face {
+  font-family: 'Barricito';
+  src: url('../cssfontstyles/Barriecito-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* ---------------------------------- */
+/*  Dosis (multiple weights)          */
+/* ---------------------------------- */
+@font-face {
+  font-family: 'Dosis';
+  src: url('../cssfontstyles/Dosis-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Dosis';
+  src: url('../cssfontstyles/Dosis-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Dosis';
+  src: url('../cssfontstyles/Dosis-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Dosis';
+  src: url('../cssfontstyles/Dosis-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Dosis';
+  src: url('../cssfontstyles/Dosis-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Dosis';
+  src: url('../cssfontstyles/Dosis-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+}
+
+/* ------------------ */
+/*  Gruppo (400)      */
+/* ------------------ */
+@font-face {
+  font-family: 'Gruppo';
+  src: url('../cssfontstyles/Gruppo-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* ---------------------------------- */
+/*  IBM Plex Serif (multiple weights) */
+/* ---------------------------------- */
+@font-face {
+  font-family: 'IBM Plex Serif';
+  src: url('../cssfontstyles/IBMPlexSerif-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'IBM Plex Serif';
+  src: url('../cssfontstyles/IBMPlexSerif-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'IBM Plex Serif';
+  src: url('../cssfontstyles/IBMPlexSerif-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'IBM Plex Serif';
+  src: url('../cssfontstyles/IBMPlexSerif-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'IBM Plex Serif';
+  src: url('../cssfontstyles/IBMPlexSerif-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Lobster';
+  src: url('../cssfontstyles/Lobster-Regular.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}

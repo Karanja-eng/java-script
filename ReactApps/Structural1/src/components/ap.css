@@ -1,0 +1,57 @@
+.App {
+  text-align: center;
+  padding: 20px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.grid-container {
+  border: 1px solid #ccc;
+}
+
+.grid-cell {
+  border: 1px solid #999;
+  position: relative;
+  cursor: pointer;
+}
+
+.grid-cell:hover {
+  background-color: #f0f0f0;
+}
+
+.grid-cell span {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  font-size: 12px;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  width: 100%;
+}
+
+.beam-design {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.beam-design button {
+  margin: 5px;
+  padding: 5px 10px;
+}
+
+.results-container {
+  max-width: 600px;
+  width: 100%;
+  border: 1px solid #ccc;
+  padding: 20px;
+}
